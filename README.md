@@ -1,8 +1,8 @@
 # Mend-It Monday — a tiny holiday for today
 
 [![make.fun](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
-[![rank](https://make.fun/badge/Herman-234/mend-tiny-holiday-14-des-2026/rank.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
-[![reward](https://make.fun/badge/Herman-234/mend-tiny-holiday-14-des-2026/reward.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
+[![rank](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/Herman-234/mend-tiny-holiday-14-des-2026/rank.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
+[![reward](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/Herman-234/mend-tiny-holiday-14-des-2026/reward.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
 
 One-line entry for the make.fun bounty
 [Name a Tiny Holiday for Today](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
