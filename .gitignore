@@ -1,0 +1,13 @@
+kit.tar.gz
+*-kit/
+kit.json
+RULES.txt
+competition.yaml
+cli/
+harness/
+prompt.txt
+muse-usage.jsonl
+submit/
+output/
+__pycache__/
+*.pyc
